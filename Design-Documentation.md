@@ -10,6 +10,13 @@
 
 You can access our updated Figma prototype [here](https://www.figma.com/file/TDqMHMF6R32ZuRvzBBHK0q/Team-105---Low-Fidelity-Model?type=design&node-id=0%3A1&mode=design&t=pccR8BBetMAe9Jzp-1). You will see that compared to the initial proposal, some screens have been deleted and some components have been refactored. For example, there is no longer a study plan that is editable and viewable from the profile page. 
 
+We started off by drawing our *very rough* designs on the blackboard, and talking through how the different screens would allow for our desired features:
+
+<br></br>
+
+![blackboard](https://github.com/Ryanmaxin/AceInterviewer/assets/90675771/4172b53f-26e3-4e4d-845c-548a61a4bfe7)
+
+
 For your convenience, the (low fidelity) newest prototype is displayed here:
 
 <br></br>
@@ -23,11 +30,11 @@ For your convenience, the (low fidelity) newest prototype is displayed here:
 ![7-profile](https://github.com/Ryanmaxin/AceInterviewer/assets/90675771/25e136be-343c-4feb-83b9-ef5ffb6da1cb)
 
 
-# UML Diagram
+## UML Diagram
 
 ![UML__2_](https://github.com/Ryanmaxin/AceInterviewer/assets/90675771/ef581c93-d331-46a0-b3ec-8c2fca2e93e9)
 
 
-# Component Diagram
+## Component Diagram
 
 ![uml-Page-2](https://github.com/Ryanmaxin/AceInterviewer/assets/90675771/7e8e69d7-672e-4fb1-95d2-0b875a4d138c)
